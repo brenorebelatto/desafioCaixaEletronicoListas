@@ -1,0 +1,14 @@
+C:\Users\Breno Rebelatto\OneDrive\Desktop\Projetos\CODES\DesafioBancoArray\bin\Debug\net10.0\DesafioBancoArray.exe
+C:\Users\Breno Rebelatto\OneDrive\Desktop\Projetos\CODES\DesafioBancoArray\bin\Debug\net10.0\DesafioBancoArray.deps.json
+C:\Users\Breno Rebelatto\OneDrive\Desktop\Projetos\CODES\DesafioBancoArray\bin\Debug\net10.0\DesafioBancoArray.runtimeconfig.json
+C:\Users\Breno Rebelatto\OneDrive\Desktop\Projetos\CODES\DesafioBancoArray\bin\Debug\net10.0\DesafioBancoArray.dll
+C:\Users\Breno Rebelatto\OneDrive\Desktop\Projetos\CODES\DesafioBancoArray\bin\Debug\net10.0\DesafioBancoArray.pdb
+C:\Users\Breno Rebelatto\OneDrive\Desktop\Projetos\CODES\DesafioBancoArray\obj\Debug\net10.0\DesafioBancoArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Breno Rebelatto\OneDrive\Desktop\Projetos\CODES\DesafioBancoArray\obj\Debug\net10.0\DesafioBancoArray.AssemblyInfoInputs.cache
+C:\Users\Breno Rebelatto\OneDrive\Desktop\Projetos\CODES\DesafioBancoArray\obj\Debug\net10.0\DesafioBancoArray.AssemblyInfo.cs
+C:\Users\Breno Rebelatto\OneDrive\Desktop\Projetos\CODES\DesafioBancoArray\obj\Debug\net10.0\DesafioBancoArray.csproj.CoreCompileInputs.cache
+C:\Users\Breno Rebelatto\OneDrive\Desktop\Projetos\CODES\DesafioBancoArray\obj\Debug\net10.0\DesafioBancoArray.dll
+C:\Users\Breno Rebelatto\OneDrive\Desktop\Projetos\CODES\DesafioBancoArray\obj\Debug\net10.0\refint\DesafioBancoArray.dll
+C:\Users\Breno Rebelatto\OneDrive\Desktop\Projetos\CODES\DesafioBancoArray\obj\Debug\net10.0\DesafioBancoArray.pdb
+C:\Users\Breno Rebelatto\OneDrive\Desktop\Projetos\CODES\DesafioBancoArray\obj\Debug\net10.0\DesafioBancoArray.genruntimeconfig.cache
+C:\Users\Breno Rebelatto\OneDrive\Desktop\Projetos\CODES\DesafioBancoArray\obj\Debug\net10.0\ref\DesafioBancoArray.dll
